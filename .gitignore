@@ -22,9 +22,8 @@ core/src/bpf/shadow.skel.h
 core/src/bpf/vmlinux.h
 
 # ─── Test Suite ──────────────────────────────────────────────────────────────
-# Track test source files but ignore the large Catch2 amalgamated headers
-tests/catch2/catch_amalgamated.hpp
-tests/catch2/catch_amalgamated.cpp
+# Tests directory - not tracked in main repo
+tests/
 
 # ─── Runtime Temp Files ──────────────────────────────────────────────────────
 # Created by Shadow at runtime — never need to be committed
